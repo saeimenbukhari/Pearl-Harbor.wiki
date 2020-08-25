@@ -1,0 +1,4 @@
+# recent software project development
+The Game that we have been developing throughout the year is called “Pearl Harbor”. It is a 3D game made with the Unity game engine for PC. The genre of the game is a hybrid between Action/Adventure and Survival. It is a single-player survival game. For this game, we have followed the agile incremental process model methodology for the software development project. We have used the following tools: Unity3D, Visual Studio, Microsoft Word, Microsoft PowerPoint, Mixamo, Blender, Unity Asset Store, C#.
+
+For more info on [Custom Software Development](https://novateus.com/) please send an email my way. 
